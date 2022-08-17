@@ -1,2 +1,2 @@
 
-![member_diagram](https://user-images.githubusercontent.com/24771844/185051652-6bfbec89-cb02-4fbc-a727-c91d89ddef25.png)
+<img width="1423" alt="image" src="https://user-images.githubusercontent.com/24771844/185051953-3f14a073-41c6-4f6d-9b1b-d9d61e6db1cd.png">
